@@ -1,0 +1,242 @@
+body {
+    background-color: #ffcce6;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 300px;
+}
+
+.input-display {
+    background: #fdf2f8;
+    padding: 10px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #ff99cc;
+    color: #ff3399;
+}
+
+.numpad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 15px;
+    border-radius: 50%;
+    border: none;
+    background: #fff0f5;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+body {
+    background-color: #ffcce6;
+    background-image: radial-gradient(#ff99cc 10%, transparent 10%);
+    background-size: 30px 30px; /* Crea un efecto de puntos o corazones pequeños */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.header-icon {
+    font-size: 3rem; /* Esto los hace grandes como en el video */
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.title {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Animación opcional para que el corazón palpite */
+.heart {
+    display: inline-block;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Título Principal (Pantalla de Bloqueo) */
+.main-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.2rem;
+    color: #ff3399;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 4px rgba(255, 153, 204, 0.3);
+}
+
+.subtitle {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+/* Título de la Sorpresa (Pantalla Final) */
+.romantic-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.8rem;
+    color: #e60073;
+    animation: fadeInDown 1.5s ease;
+}
+
+.love-letter {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #555;
+    padding: 0 20px;
+}
+
+/* Animación de entrada suave */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Importar fuentes elegantes */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;600&display=swap');
+
+.screen {
+    transition: all 0.5s ease-in-out;
+}
+
+.hidden {
+    display: none !important; /* Esto evita que se encimen las pantallas */
+}
+
+/* Títulos con personalidad */
+.main-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    color: #ff3399;
+    margin: 10px 0;
+    text-shadow: 2px 2px 8px rgba(255, 51, 153, 0.2);
+}
+
+.romantic-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    color: #e60073;
+    line-height: 1.2;
+}
+
+.romantic-title2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: #e60073;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    color: #999;
+    margin-bottom: 20px;
+}
+
+/* Animación del corazón principal */
+.heart-main {
+    display: inline-block;
+    animation: pulse 1.5s infinite;
+    font-size: 2.5rem;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.flower-bundle {
+    font-size: 3rem;
+    margin: 20px 0;
+}
+
+button:hover { background: #ff99cc; color: white; }
+
+.hidden { display: none; }
+
+/* Estilo para cada corazón de la lluvia */
+.heart-particle {
+    position: fixed;
+    top: -10px;
+    user-select: none;
+    pointer-events: none;
+    z-index: 9999;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
+
+/* Animación de sacudida para el error */
+.shake-error {
+    animation: shake 0.5s;
+    color: #ff0000 !important; /* Cambia a rojo cuando se enoja */
+    font-weight: bold;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    50% { transform: translateX(10px); }
+    75% { transform: translateX(-10px); }
+    100% { transform: translateX(0); }
+}
+
+.typewriter {
+  overflow: hidden; /* Oculta el texto que aún no aparece */
+  border-right: .15em solid #e60073; /* El cursor parpadeante */
+  white-space: nowrap; /* Mantiene el texto en una sola línea */
+  margin: 0 auto; 
+  letter-spacing: .10em; 
+  animation: 
+    typing 3.5s steps(40, end),
+    blink-caret .75s step-end infinite;
+}
+
+/* El efecto de escribir */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* El parpadeo del cursor */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: #e60073; }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Ti ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <div id="login-screen" class="screen">
+        <div class="header-icon">
+            <span class="lock">🔒</span>
+            <span class="heart-main">❤️</span>
+        </div>
+        <h1 class="main-title">Nuestra Fecha Especial</h1>
+        <p class="subtitle">Solo tú conoces la llave de este corazón...</p>
+        
+        <div class="input-display" id="display">DD / MM / AAAA</div>
+        
+        <div class="numpad">
+            <button onclick="addNumber('1')">1</button>
+            <button onclick="addNumber('2')">2</button>
+            <button onclick="addNumber('3')">3</button>
+            <button onclick="addNumber('4')">4</button>
+            <button onclick="addNumber('5')">5</button>
+            <button onclick="addNumber('6')">6</button>
+            <button onclick="addNumber('7')">7</button>
+            <button onclick="addNumber('8')">8</button>
+            <button onclick="addNumber('9')">9</button>
+            <button class="btn-clear" onclick="clearDisplay()">Borrar</button>
+            <button onclick="addNumber('0')">0</button>
+            <button class="btn-enter" onclick="checkDate()">❤️</button>
+        </div>
+    </div>
+
+    <div id="surprise-screen" class="screen hidden">
+        <h2 class="romantic-title">¡Quiero que seas mi San Valentín! 🌹</h2>
+        <div class="flower-bundle">🌷✨</div>
+        <p class="love-letter">Porque cada momento a tu lado es único y valioso, quiero compartir con usted este día especial, gracias por ser mi compañera, mi amiga y el amor de mi vida.</p>
+        <h2 class="romantic-title2">¡Feliz San Valentín Corazón! 🌹</h2>
+        <h2 class="romantic-title2 typewriter">¡Te Amo mi Jaho!❤️</h2>
+        <button class="btn-reset" onclick="location.reload()">Volver a empezar</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
